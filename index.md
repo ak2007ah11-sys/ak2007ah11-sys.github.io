@@ -1,10 +1,10 @@
 ---
-title: YOUR NAME
+title: Amin Abou Haikel
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Amin Abou Haikel 👋
 
-Computer Engineering student at **Bahçeşehir University**.
+Artificial Intelligence Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
@@ -50,6 +50,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab: I liked the introduction lab the most because it was a good breaking in. It helped me remove the rust off my c++ knowledge and reminded me that I was back in action and that I had to study if I wanted to succeed.
+## 💡 My favorite lab: I liked the introduction lab the most because it was a good breaking in. It helped me remove the rust off my c++ knowledge and reminded me that I was back in action and I learned that I had a long way to go in C++.
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+
