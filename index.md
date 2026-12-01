@@ -15,7 +15,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 🧱 CMP2003 Labs
 
-| Lab | Topic | The Tasks I Worked On | Code |
+| Lab | Topic | The Tasks I Worked On Multiple Types and Tasks Concerning Data | Code |
 |:---:|-------|--------------|:----:|
 | 1 | Git Introduction | My first repository, commits and pushes | |
 | 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/ak2007ah11-sys/ak2007ah11-sys.github.io/tree/main/Labs/lab02-functions-arrays) |
@@ -27,7 +27,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/ak2007ah11-sys/ak2007ah11-sys.github.io/tree/main/Labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/ak2007ah11-sys/ak2007ah11-sys.github.io/tree/main/Labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
 ---
 
